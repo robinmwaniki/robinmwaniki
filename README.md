@@ -2,7 +2,7 @@
 
 ### Junior Software Developer | Java & Spring Boot
 
-![Robin Mwaniki](https://raw.githubusercontent.com/robinmwaniki/Robin-portfolio/main/image.jpeg)
+![Robin Mwaniki](https://avatars.githubusercontent.com/u/166179741?v=4)
 
 I'm a Computer Science diploma student at Zetech University with practical backend development experience from my internship at Data Integrated Limited. I focus on building maintainable backend services, REST APIs, database-backed applications, and reliable software workflows.
 
