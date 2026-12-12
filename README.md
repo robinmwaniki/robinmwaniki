@@ -2,7 +2,7 @@
 
 ### Junior Software Developer | Java & Spring Boot
 
-I'm a Computer Science diploma graduate from Zetech University with hands-on backend development experience gained d at Data Integrated Limited, where I am now continuing my professional journey as an intern.
+I'm a Computer Science diploma graduate from Zetech University with hands-on backend development experience gained at Data Integrated Limited, where I completed my industrial attachment and continue my internship as a Developer Intern.
 
 I enjoy building backend services, developing REST APIs, working with databases, and solving practical problems through software. I'm continuously improving my skills in Java, Spring Boot, testing, and software development best practices.
 
@@ -17,6 +17,24 @@ I enjoy building backend services, developing REST APIs, working with databases,
 * **Other Tools:** Docker
 
 ### 🚀 Featured Projects
+
+* **FaceAttend**
+  A kiosk-based employee attendance platform with a Spring Boot backend, React kiosk interface and separate recognition service.
+  [Backend](https://github.com/robinmwaniki/faceattend-backend) · [Frontend](https://github.com/robinmwaniki/faceattend-frontend) · [Recognition service](https://github.com/robinmwaniki/faceattend-recognition)
+
+* **Student Finance Manager**
+  A personal finance application being modernized with Laravel and PostgreSQL.
+  [View Repository](https://github.com/robinmwaniki/Student-finance-manager)
+
+* **FPL Analytics Dashboard**
+  A React and TypeScript dashboard for exploring Fantasy Premier League statistics.
+  [View Repository](https://github.com/robinmwaniki/fpl_analytics_Dashboard)
+
+* **Skyline Weather App**
+  A responsive weather dashboard using the Open-Meteo APIs.
+  [View Repository](https://github.com/robinmwaniki/weatherApp)
+
+
 
 * **Smart Attachment & Internship Management Platform**
   A platform designed to manage student applications, internship opportunities, and attachment administration.
