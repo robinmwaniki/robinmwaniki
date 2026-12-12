@@ -2,7 +2,7 @@
 
 ### Junior Software Developer | Java & Spring Boot
 
-I'm a Computer Science diploma graduate from Zetech University with hands-on backend development experience gained at Data Integrated Limited, where I completed my industrial attachment and continued developing my software engineering experience.
+I'm a Computer Science diploma graduate from Zetech University with hands-on backend development experience gained at Data Integrated Limited, where I completed my industrial attachment and continue my internship as a Developer Intern.
 
 I enjoy building backend services, developing REST APIs, working with databases, and solving practical problems through software. I'm continuously improving my skills in Java, Spring Boot, testing, and software development best practices.
 
