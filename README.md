@@ -2,54 +2,57 @@
 
 ### Junior Software Developer | Java & Spring Boot
 
-I'm a Computer Science diploma graduate from Zetech University with practical software development experience from my developer internship at Data Integrated Limited. I have worked on REST APIs and dashboard functionality for business applications, using Java, Spring Boot, Spring Data JPA and PostgreSQL.
+![Robin Mwaniki](https://avatars.githubusercontent.com/u/166179741?v=4)
 
-I enjoy building reliable backend services, developing web applications, working with databases, and solving practical problems through software. I am also expanding my frontend and PHP development capabilities with React, TypeScript and Laravel.
+I am a Computer Science diploma graduate from Zetech University with practical software development experience. I currently work as a Developer Intern at Data Integrated Limited, contributing to backend APIs and dashboard functionality for business applications.
 
-### Technical Skills
+My main focus is Java and Spring Boot, building maintainable REST APIs, working with relational databases, and writing reliable tests. I also work with React, TypeScript and Laravel.
+
+## Education
+
+**Diploma in Computer Science** — Zetech University (2024–2026)
+
+## Technical Skills
 
 - **Languages:** Java, PHP, TypeScript, JavaScript, HTML5, CSS3
-- **Frontend:** React
+- **Frontend:** React, Next.js
 - **Backend:** Spring Boot, Laravel, REST APIs, Spring Data JPA
 - **Databases:** PostgreSQL, MySQL
 - **Testing:** JUnit, Postman
-- **Build Tools:** Maven
-- **Version Control:** Git
-- **Other Tools:** Docker
+- **Build and delivery:** Maven, Docker
+- **Version control:** Git, GitHub
 
-### 🚀 Featured Projects
+## Featured Projects
 
-- **Smart Attachment & Internship Management Platform**  
-  A platform designed to manage student applications, internship opportunities, and attachment administration.  
-  [View Repository](https://github.com/robinmwaniki/Smart-Attachment_-Internship-Management-Platform)
+| Project | Description | Links |
+|---|---|---|
+| **Employee Management System** | HR and employee workflows with a Java backend, React frontend and API gateway. | [Backend](https://github.com/robinmwaniki/employment-management-system) · [Frontend](https://github.com/robinmwaniki/ems_frontend) · [Gateway](https://github.com/robinmwaniki/ems-gateway) |
+| **FaceAttend** | Kiosk-based employee attendance platform with separate backend, frontend and recognition services. | [Backend](https://github.com/robinmwaniki/faceattend-backend) · [Frontend](https://github.com/robinmwaniki/faceattend-frontend) · [Recognition](https://github.com/robinmwaniki/faceattend-recognition) |
+| **Student Finance Manager** | Personal finance workflows for income, expenses, budgets, savings and reports, with web and Android projects. | [Web](https://github.com/robinmwaniki/Student-finance-manager) · [Android](https://github.com/robinmwaniki/student-finance-manager-android) |
+| **Smart Attachment & Internship Platform** | Platform for managing student applications, internship opportunities and attachment administration. | [Repository](https://github.com/robinmwaniki/Smart-Attachment_-Internship-Management-Platform) |
+| **FPL Analytics Dashboard** | Dashboard for exploring Fantasy Premier League statistics. | [Repository](https://github.com/robinmwaniki/fpl_analytics_Dashboard) |
+| **Skyline Weather App** | Responsive weather dashboard using Open-Meteo data. | [Repository](https://github.com/robinmwaniki/weatherApp) |
 
-- **Employee Management System**  
-  A Spring Boot application focused on employee management and role-based access control.  
-  [View Repository](https://github.com/robinmwaniki/employment-management-system)
+Project maturity varies; each repository contains its own implementation and development status.
 
-- **Student Finance Manager**  
-  A personal finance application for managing income, expenses, budgets and savings.  
-  [View Repository](https://github.com/robinmwaniki/Student-finance-manager)
+## Professional Experience
 
-### Professional Experience
+**Developer Intern — Data Integrated Limited** *(Current)*
 
-**Developer Intern — Data Integrated Limited**  
-*Industrial Attachment*
+- Develop and maintain REST API functionality using Java and Spring Boot.
+- Work with Spring Data JPA and PostgreSQL for data access and persistence.
+- Write automated tests with JUnit and validate API behavior with Postman.
+- Use Maven, Git and collaborative development workflows.
+- Contribute to CRM dashboard improvements and troubleshoot application issues with the development team.
 
-- Developed and worked with REST API endpoints for a CRM dashboard using Java and Spring Boot.
-- Worked with Spring Data JPA and PostgreSQL to support data access and persistence.
-- Wrote unit tests using JUnit and tested API endpoints with Postman.
-- Used Maven for builds and Git for version control.
-- Contributed to dashboard improvements aimed at reducing manual sales-summary processing.
-- Collaborated with the development team to troubleshoot issues and improve application functionality.
-
-### Certifications
+## Certifications
 
 - Cisco Networking Academy — Introduction to Networks
 - Cisco Networking Academy — Switching, Routing and Wireless Essentials
 
-### Connect With Me
+## Connect
 
+- **Portfolio:** [robin-portfolio.robinmwaniki3.workers.dev](https://robin-portfolio.robinmwaniki3.workers.dev/)
 - **GitHub:** [robinmwaniki](https://github.com/robinmwaniki)
 - **LinkedIn:** [Robin Mwaniki](https://www.linkedin.com/in/robin-mwaniki-a55598339)
 - **Email:** [robinmwaniki3@gmail.com](mailto:robinmwaniki3@gmail.com)
